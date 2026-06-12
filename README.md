@@ -2,6 +2,11 @@
 
 TheMealDB API üzerinden binlerce yemek tarifine ulaşabileceğiniz, React Native (Expo) ile geliştirilmiş bir mobil yemek tarifi uygulamasıdır. Kategorilere göre tarifleri keşfedebilir, tarif detaylarını inceleyebilir, malzeme listelerini görüntüleyebilir ve yemeğin yapılışını YouTube videosu ile izleyebilirsiniz.
 
+
+## 📷 Ekran Görüntüsü
+
+<img width="369" height="720" alt="EkranKayd2026-06-1214 08 56-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/3cdde735-6aee-43c6-9a08-3b2d1de46813" />
+
 ## 🛠️ Kullanılan Teknolojiler
 
 - React Native 0.85.3
